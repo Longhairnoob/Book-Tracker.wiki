@@ -19,7 +19,7 @@ kjør Ruby-kommando for inatallasjon:
 Dette sørger for at du har cocoapods installert og klar på maskinen. Deretter naviger til prosjektmappen.
 Sørg for at Podfile ligger i samme mappe som prosjektfilen.
 
-BILDE!
+![](https://i.imgur.com/TO2u8qw.png)
 
 Deretter kjør kommando: `$ pod install`
 
