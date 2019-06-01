@@ -1,0 +1,1 @@
+Velkommen til Book Tracker! Her vil du finne informasjon om prosjektet, installasjonsguide, og hvordan du kan bidra.
