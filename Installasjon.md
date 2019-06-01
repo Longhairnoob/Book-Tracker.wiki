@@ -1,5 +1,5 @@
 Prosjektet er klart til nedlasting, og du trenger bare Xcode for å laste ned, og begynne å videreutvikle om du ønsker. Alle swift-filer ligger i prosjektmappen. 
-For å få tilgang til databasefunksjoner må du laste ned og installere [Cocoapods](https://cocoapods.org/) og installere relevante pods (disse er deklarert i .podfile). 
+For å få tilgang til databasefunksjoner må du laste ned og installere [Cocoapods](https://cocoapods.org/) og installere relevante pods (disse er deklarert i Podfile). 
 Du kan også knytte prosjektet til en egen database via Firebase, om ønskelig.
 
 # Setup
