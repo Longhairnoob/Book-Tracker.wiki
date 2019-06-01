@@ -36,20 +36,21 @@ Prosjektet bruker Firebase som database les mer om Firebase [her](https://fireba
 Du kan finne guide til oppsett og bruk av firebase under
 [Firebase docs](https://firebase.google.com/docs/database)
 
-1. Lag ditt eget firebase prosjekt
+1. ### Lag ditt eget firebase prosjekt
 
 Logg inn med din google konto i [Firebase konsollen](Https://console.firebase.google.com), velg "Nytt Prosjekt", og velg et navn på prosjektet.
 
-2. Registrer prosjektet mot Firebase
+2. ### Registrer prosjektet mot Firebase
 
 I prosjektoversikten velg iOS ikonet og følg anvisningene fra firebase. 
 
 Skriv inn prosjektets bundle ID, dette finner du her:
 
 ![](https://cocoacasts.s3.amazonaws.com/what-are-app-ids-and-bundle-identifiers/figure-project-configuration-1.jpg)
+
 I dette tilfellet er bundle ID'en com.cocoacasts.Memos. Dette kan du endre selv om du ønsker.
 
-3. Last ned Firebase konfigureringsfil
+3. ### Last ned Firebase konfigureringsfil
 
 I Firebase konsollen, klikk `Download GoogleService-Info.plist` og erstatt denne filen med .plist filen som allerede ligger i prosjektet
 
